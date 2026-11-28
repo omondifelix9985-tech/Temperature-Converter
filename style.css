@@ -1,0 +1,181 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --secondary-color: #000;
+  --primary-color: #fff;
+
+  --accent-orange: #e86a33;
+  --light-orange: #f8f0e5;
+  --hover-orange: #eadbc8;
+
+  --accent-green: #28a745;
+  --light-green: #a3f0c4;
+  --hover-green: #e6fff0;
+
+  --accent-red: #dc3545;
+  --light-red: #ffbdbd;
+  --hover-red: #fff0f0;
+
+  --dark-shadow-3: rgba(0, 0, 0, 0.3);
+  --light-shadow-3: rgba(255, 255, 255, 0.3);
+
+  --dark-shadow-5: rgba(0, 0, 0, 0.5);
+  --light-shadow-5: rgba(255, 255, 255, 0.5);
+
+  --Nova-font: "Nova Flat", system-ui;
+  --Roboto-font: "Roboto", sans-serif;
+  --Poppins-font: "Poppins", sans-serif;
+  --DM-Sans: "DM Sans", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  font-family: var(--Roboto-font);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+}
+
+.container {
+  width: 100%;
+  max-width: 800px;
+  background-color: var(--primary-color);
+  border: 2px solid #5415e7;
+  border-radius: 20px;
+  corner-shape: squircle;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.content-wrapper {
+  width: 250px;
+  height: 300px;
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+}
+
+.heading-wrapper > h1 {
+  color: #5415e7;
+  font-family: var(--Roboto-font);
+  font-size: 2rem;
+  font-weight: 400;
+  text-align: center;
+}
+
+.input-wrapper {
+  width: 100%;
+}
+
+.input-wrapper > label {
+  color: #5415e7;
+  font-size: 0.9rem;
+}
+
+.temp-input {
+  width: 230px;
+  background-color: transparent;
+  color: #5415e7;
+  border: 2px solid var(--dark-shadow-3);
+  border-radius: 8px;
+  corner-shape: squircle;
+  outline: none;
+  margin-top: 5px;
+  padding: 10px;
+  transition: all 0.3s ease;
+}
+
+.temp-input:hover {
+  border-color: var(--dark-shadow-5);
+}
+
+.temp-input:focus {
+  border-color: #5415e7;
+}
+
+.radio-wrapper label {
+  color: #5415e7;
+}
+
+.button-wrapper {
+  width: 230px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.action-button {
+  width: 100%;
+  background: linear-gradient(-45deg, #5415e7, #5e02f1ee);
+  color: var(--primary-color);
+  cursor: pointer;
+  border: none;
+  border-radius: 30px;
+  padding: 15px;
+  transition: all 0.3s ease;
+}
+
+.action-button:hover {
+  background: linear-gradient(-45deg, #370aa0, #6f25e6ee);
+  box-shadow:
+    0 0 3px var(--dark-shadow-3),
+    0 0 5px var(--dark-shadow-3),
+    0 0 8px var(--dark-shadow-3),
+    0 0 8px var(--dark-shadow-3);
+}
+
+.action-button:active {
+  scale: 0.9;
+}
+
+.temp-wrapper {
+  position: relative;
+  width: 250px;
+  height: 300px;
+  background-color: #5415e7;
+  overflow: hidden;
+}
+
+.temp-result {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+}
+
+.clip-card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--dark-shadow-5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  clip-path: circle(10% at 0% 0%);
+  transition: all 0.3s ease;
+}
+
+.clip-card.expand{
+  clip-path: circle(75%);
+}
